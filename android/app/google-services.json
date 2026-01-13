@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "144277786602",
+    "firebase_url": "https://datlichkhambenh-57192-default-rtdb.firebaseio.com",
+    "project_id": "datlichkhambenh-57192",
+    "storage_bucket": "datlichkhambenh-57192.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:144277786602:android:971f8919dd1e0856456c93",
+        "android_client_info": {
+          "package_name": "com.example.kyvy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQZBwx-uH_Ucuhtf9yrkC8exu6H-nt0Ms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
